@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
@@ -232,7 +232,7 @@
           <p style="margin-bottom: 16px;">
             Want to collaborate or say hello? Reach out via email or check out my repositories on GitHub.
           </p>
-          <a href="mailto:hello@yadavchandan.com.np" class="btn btn-secondary">Send an Email</a>
+          <a href="mailto: chandanyadav.me2@gmail.com" class="btn btn-secondary">Send an Email</a>
         </div>
       </section>
     </main>
